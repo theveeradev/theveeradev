@@ -123,19 +123,6 @@ public final class Veera implements JavaDeveloper {
   <img src="https://streak-stats.demolab.com?user=veeraasomu09-tech&hide_border=true&background=0d1117&ring=ED8B00&fire=ED8B00&currStreakLabel=ED8B00&sideLabels=ED8B00&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" alt="GitHub streak" />
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=veeraasomu09-tech&bg_color=0d1117&color=c9d1d9&line=ED8B00&point=5382A1&area=true&area_color=ED8B00&hide_border=true" alt="Contribution graph" />
-</p>
-
-<!-- Snake animation: appears after the "Generate snake animation" GitHub Action runs once -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/veeraasomu09-tech/veeraasomu09-tech/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/veeraasomu09-tech/veeraasomu09-tech/output/github-snake.svg" />
-    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/veeraasomu09-tech/veeraasomu09-tech/output/github-snake-dark.svg" />
-  </picture>
-</p>
-
 ---
 
 ## 🤝 Let's connect
