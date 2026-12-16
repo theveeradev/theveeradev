@@ -1,10 +1,10 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ED8B00,50:E76F00,100:5382A1&height=220&section=header&text=Veerabaghu%20S&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Aspiring%20Java%20Developer%20%E2%98%95&descSize=18&descAlignY=57" alt="Header banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ED8B00,50:E76F00,100:5382A1&height=220&section=header&text=Veerabaghu%20S&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20Java%20Developer%20%E2%98%95&descSize=18&descAlignY=57" alt="Header banner" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1000&color=ED8B00&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Veera+%F0%9F%91%8B;Aspiring+Java+Developer+%E2%98%95;Mastering+Core+Java+%26+OOP;Solving+problems+on+HackerRank+%F0%9F%A7%A9;Next+up%3A+DSA+%26+Spring+Boot" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1000&color=ED8B00&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Veera+%F0%9F%91%8B;Backend+Java+Developer+%E2%98%95;Building+server-side+apps+with+Java;Mastering+Core+Java+%26+OOP;Solving+problems+on+HackerRank+%F0%9F%A7%A9;Next+up%3A+DSA+%26+Spring+Boot" alt="Typing intro" />
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@
 
 <img align="right" width="140" src="https://skillicons.dev/icons?i=java&theme=dark" alt="Java" />
 
-**B.Tech Information Technology student** on a focused path to becoming a **Java Developer**.
+**B.Tech Information Technology student** on a focused path to becoming a **Backend Java Developer**.
 
 I believe strong fundamentals beat shortcuts, so I am building mine the right way:
 **clean code, solid OOP and daily problem-solving.**
@@ -43,9 +43,9 @@ I believe strong fundamentals beat shortcuts, so I am building mine the right wa
  * @version 1st Year · B.Tech IT
  * @since   2026
  */
-public final class Veera implements JavaDeveloper {
+public final class Veera implements BackendDeveloper {
 
-    private final String       role       = "Aspiring Java Developer";
+    private final String       role       = "Backend Java Developer";
     private final List<String> learning   = List.of("Core Java", "OOP", "Git");
     private final List<String> nextUp     = List.of("Data Structures & Algorithms", "Spring Boot");
     private final String       hackerRank = "hackerrank.com/profile/the_veera_dev";
@@ -79,8 +79,9 @@ public final class Veera implements JavaDeveloper {
 | 🔀 | **Git & GitHub** | Commits, branches, pull requests | 🟡 Learning |
 | 🧠 | **DSA** | Arrays, linked lists, stacks, queues, trees, sorting, searching | ⏳ Next |
 | 🍃 | **Spring Boot** | REST APIs, dependency injection, building back ends | ⏳ Next |
+| 🗄️ | **Databases** | SQL, MySQL, JDBC | 🔜 Planned |
 
-<sub>🟡 In progress &nbsp;·&nbsp; ⏳ Up next</sub>
+<sub>🟡 In progress &nbsp;·&nbsp; ⏳ Up next &nbsp;·&nbsp; 🔜 Planned</sub>
 
 </div>
 
@@ -106,7 +107,7 @@ public final class Veera implements JavaDeveloper {
 
 | Languages | Tools | Exploring next |
 |:---------:|:-----:|:--------------:|
-| <img src="https://skillicons.dev/icons?i=java,c&theme=dark" alt="Java, C" /> | <img src="https://skillicons.dev/icons?i=git,github,idea&theme=dark" alt="Git, GitHub, IntelliJ IDEA" /> | <img src="https://skillicons.dev/icons?i=spring&theme=dark" alt="Spring" /> |
+| <img src="https://skillicons.dev/icons?i=java,c&theme=dark" alt="Java, C" /> | <img src="https://skillicons.dev/icons?i=git,github,idea&theme=dark" alt="Git, GitHub, IntelliJ IDEA" /> | <img src="https://skillicons.dev/icons?i=spring,mysql&theme=dark" alt="Spring, MySQL" /> |
 
 </div>
 
