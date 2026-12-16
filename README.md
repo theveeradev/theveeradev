@@ -113,15 +113,10 @@ public final class Veera implements BackendDeveloper {
 
 ---
 
-## 📊 GitHub analytics
+## ⚙️ Backend in action
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=veeraasomu09-tech&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0d1117&title_color=ED8B00&icon_color=ED8B00&text_color=c9d1d9&ring_color=ED8B00" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=veeraasomu09-tech&layout=compact&hide_border=true&langs_count=6&bg_color=0d1117&title_color=ED8B00&text_color=c9d1d9" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=veeraasomu09-tech&hide_border=true&background=0d1117&ring=ED8B00&fire=ED8B00&currStreakLabel=ED8B00&sideLabels=ED8B00&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" alt="GitHub streak" />
+  <img src="./assets/backend-terminal.svg" width="100%" alt="Animated terminal: compiling and running a Java backend that serves REST API requests" />
 </p>
 
 ---
