@@ -116,7 +116,7 @@ public final class Veera implements BackendDeveloper {
 ## ⚙️ Backend in action
 
 <p align="center">
-  <img src="./assets/backend-terminal.svg" width="100%" alt="Animated terminal: compiling and running a Java backend that serves REST API requests" />
+  <img src="backend-terminal.svg" width="100%" alt="Animated terminal: compiling and running a Java backend that serves REST API requests" />
 </p>
 
 ---
